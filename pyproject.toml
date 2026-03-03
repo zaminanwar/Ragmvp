@@ -1,0 +1,52 @@
+[project]
+name = "local-agentic-graphrag"
+version = "0.1.0"
+description = "Local Agentic GraphRAG system with Ollama, ChromaDB, Microsoft GraphRAG, and LangGraph"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "langchain-ollama>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "langgraph>=0.2.0",
+    "graphrag>=2.0.0",
+    "chromadb>=0.5.0",
+    "unstructured[all-docs]>=0.16.0",
+    "rank-bm25>=0.2.2",
+    "streamlit>=1.40.0",
+    "pyvis>=0.3.2",
+    "pandas>=2.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "tiktoken>=0.7.0",
+    "networkx>=3.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "integration: marks tests requiring Ollama to be running",
+]
