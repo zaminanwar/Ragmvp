@@ -1,0 +1,70 @@
+STRUCTURAL AND SAFETY SPECIFICATION
+Document: SPC-STRC-2024-Rev4
+Passenger Coach Platform — Car Body Structure, Crashworthiness, and Fire Safety
+
+1. SCOPE
+This specification defines the structural design, material selection, crashworthiness, and fire safety requirements for the Viaggio Next Level passenger coach car body. It covers the primary load-bearing structure, interior fitout materials, and passive safety systems.
+
+2. APPLICABLE STANDARDS
+- EN 12663-1:2010 — Structural requirements of railway vehicle bodies (Category P-I)
+- EN 15227:2020 — Crashworthiness requirements for railway vehicles
+- EN 45545-2:2020 — Fire protection — Requirements for fire behaviour of materials (Operation Category 4, Design Category A)
+- EN 45545-3 — Fire resistance requirements for fire barriers
+- EN 45545-5 — Fire safety requirements for electrical equipment
+- TSI LOC&PAS — Technical Specification for Interoperability (Locomotives and Passenger Rolling Stock)
+
+3. CAR BODY STRUCTURE
+- Construction: welded stainless steel (1.4003 grade) monocoque with aluminium roof
+- Overall length: 26,400 mm
+- Width: 2,825 mm
+- Floor height above rail: 1,250 mm (entry), 1,170 mm (saloon)
+- Tare weight: 52 tonnes (second class variant)
+- Maximum axle load: 17 tonnes
+
+4. STRUCTURAL LOADS
+- Longitudinal compressive force at buffer height: 1,500 kN per EN 12663-1 P-I
+- Vertical fatigue load: 1.3 × tare weight, 10 million cycles
+- Lateral wind load: 1.5 kN/m² at 3m height (equivalent to 200 km/h crosswind)
+- Proof pressure for sealed coach body: ±4 kPa (tunnel pressure pulse)
+- Thermal stress: structure designed for -40°C to +60°C without permanent deformation
+
+5. CRASHWORTHINESS
+- Compliant with EN 15227 Category C-I (locomotive-hauled passenger coach)
+- Collision scenario 1: 36 km/h coach-to-rigid-wall, energy absorption via crumple zones ≥ 2 MJ
+- Anti-climbing features at both ends per EN 15227 Annex A
+- Survival space: minimum 750 mm free crush distance before passenger compartment intrusion
+- Interior fittings secured to withstand 5g longitudinal, 3g lateral, 1g vertical per EN 12663-1
+
+6. FIRE SAFETY — MATERIALS
+- All interior materials comply with EN 45545-2 at Hazard Level HL3 (Operation Category 4)
+- Seat upholstery: flame-retardant wool blend, R1 requirement set (MARHE ≤ 90 kW/m²)
+- Floor covering: rubber composite, R3 requirement set (Ds max ≤ 300 at 4 min, no flaming droplets)
+- Wall and ceiling panels: phenolic composite with aluminium face, R1 requirement set
+- Cable management: all cable conduits rated to EN 45545-3 fire barrier requirements with 30-minute integrity
+
+7. FIRE DETECTION AND SUPPRESSION
+- Smoke detectors: optical type, installed in saloon ceiling (spacing per EN 54-7), vestibules, toilets, and electrical cabinets
+- Detector interface: connected to TCMS fire alarm loop, triggers PA announcement within 5 seconds
+- Portable fire extinguishers: 2 × 6 kg ABC powder per coach, mounted at vestibule areas
+- Electrical cabinet suppression: aerosol-type fixed extinguishing in each main distribution panel
+
+8. EMERGENCY EGRESS
+- Passenger doors: 4 per coach (2 per side), clear opening width 800 mm
+- Emergency exit windows: 2 per side, hammer-breakable laminated glass, clear opening 700 mm × 500 mm
+- Emergency door release: interior and exterior handles, operable without tools
+- Aisle width: minimum 450 mm between seat rows, 550 mm in vestibule area
+- Coach evacuation time target: full passenger load (286 persons) within 90 seconds via all exits
+
+9. THERMAL PERFORMANCE OF STRUCTURE
+- Wall insulation: mineral wool panels, 80 mm thickness, thermal conductivity 0.035 W/(m·K)
+- Roof insulation: 100 mm mineral wool + vapour barrier
+- Floor insulation: 60 mm rigid foam panels (phenolic, HL3 compliant)
+- U-value of coach body envelope: ≤ 1.0 W/(m²·K)
+- Window glazing: double-pane insulated glass, U-value ≤ 2.0 W/(m²·K), compliant with EN 14752
+- No condensation on interior surfaces at -25°C external, +22°C interior, 60% RH
+
+10. CORROSION PROTECTION
+- External surfaces: chromate-free primer + polyurethane topcoat, 15-year corrosion warranty
+- Underframe: bituminous anti-stone-chipping coating, resistant to de-icing salt spray per EN ISO 9227
+- Stainless steel grade 1.4003 selected for resistance to atmospheric corrosion without painting of structural members
+- All dissimilar metal joints isolated to prevent galvanic corrosion

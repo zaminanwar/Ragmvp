@@ -1,0 +1,62 @@
+ELECTRICAL SYSTEMS SPECIFICATION
+Document: SPC-ELEC-2024-Rev2
+Passenger Coach Platform — Electrical and Power Distribution
+
+1. SCOPE
+This specification covers the electrical architecture, power distribution, wiring, and electronic subsystems for the Viaggio Next Level passenger coach. It applies to all variants including first class, second class, and restaurant coaches.
+
+2. APPLICABLE STANDARDS
+- EN 50155:2017 — Electronic equipment used on rolling stock (Temperature class OX: -40°C to +70°C)
+- EN 50121-3-2 — EMC for rolling stock apparatus
+- EN 45545-2 — Fire protection — Requirements for fire behaviour of materials and components (Hazard Level HL3)
+- EN 50153 — Protective provisions relating to electrical hazards
+- IEC 61373 — Shock and vibration tests for railway equipment
+
+3. POWER SUPPLY ARCHITECTURE
+- Main auxiliary power bus: AC 400V 3-phase, 50 Hz, supplied from locomotive HEP (Head End Power)
+- Battery backup: 110V DC nominal, lithium iron phosphate (LiFePO4), 48 Ah capacity
+- Battery autonomy: minimum 90 minutes for emergency lighting, door controls, PA system, and TCMS at +20°C ambient
+- Battery performance at -40°C: minimum 60% of nominal capacity (28.8 Ah), sufficient for 45 minutes emergency operation
+
+4. WIRING AND CABLES
+- All train-line cables: halogen-free, low-smoke per EN 45545-2 HL3
+- Primary power cables: rated for -50°C to +90°C continuous operation
+- Signal cables: twisted shielded pairs, rated -40°C to +85°C
+- Cable routing: segregated power/signal trays with minimum 100mm separation
+- Total cable weight per coach: approximately 1,850 kg
+
+5. LIGHTING SYSTEM
+- Passenger saloon: LED panels, 300 lux at table height (reading), 150 lux (ambient), 50 lux (night mode)
+- Emergency lighting: maintained LED strips, automatically activated on main power loss within 0.5 seconds
+- Emergency lighting duration: minimum 90 minutes per EN 13272
+- Driver's cab: dimmable LED, red night mode available
+- Exterior: LED marker lights, destination displays rated IP65
+
+6. PASSENGER INFORMATION SYSTEM (PIS)
+- TFT displays: 29-inch wide-format, one per vestibule area (4 total per coach)
+- Interior LED dot-matrix: running text displays above each door (8 per coach)
+- Audio: PA system with 85 dB(A) output at 1m, speech intelligibility STI ≥ 0.55 per EN 60268-16
+- Real-time data feed from TCMS: next station, delays, connections, coach temperature
+- PIS controller operates at EN 50155 temperature class TX (-25°C to +70°C)
+
+7. DOOR CONTROL ELECTRONICS
+- Each powered sliding door has an independent door control unit (DCU)
+- DCU rated to EN 50155 temperature class OX (-40°C to +70°C)
+- Door obstruction detection: light curtain + sensitive door edge, response time < 100ms
+- Emergency door release: mechanical, operable without electrical power
+- Door open/close cycle time: 3.5 seconds open, 4.0 seconds close
+
+8. ELECTROMAGNETIC COMPATIBILITY
+- All electronic equipment meets EN 50121-3-2 emission and immunity limits
+- Conducted emissions: Class A per CISPR 32
+- Radiated immunity: 20 V/m from 80 MHz to 6 GHz per EN 50121-3-2
+
+9. GROUNDING AND LIGHTNING PROTECTION
+- Coach body grounding: single-point ground bus connected to running rail via carbon brush
+- Lightning surge protection on all external interfaces per EN 50124-1, 4 kV/2.5 kA
+- Overvoltage protection on HEP input: varistor bank rated 1200V AC
+
+10. CONNECTOR STANDARDS
+- Inter-coach connectors: UIC 558 compliant, IP67 rated
+- Internal subsystem connectors: industrial circular M12/M23, IP65 minimum
+- All connectors rated for minimum 5,000 mating cycles and operable at -40°C

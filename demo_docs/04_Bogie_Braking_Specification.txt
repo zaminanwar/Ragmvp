@@ -1,0 +1,71 @@
+BOGIE AND BRAKING SYSTEM SPECIFICATION
+Document: SPC-BOGI-2024-Rev2
+Passenger Coach Platform — Running Gear and Braking Subsystems
+
+1. SCOPE
+This specification covers the bogie frame, suspension, wheelsets, and braking system for the Viaggio Next Level passenger coach. The coach is designed for locomotive-hauled intercity and long-distance service at speeds up to 230 km/h.
+
+2. APPLICABLE STANDARDS
+- EN 13749:2021 — Bogie frames — Method of specifying structural requirements
+- EN 13260:2020 — Wheelsets and bogies — Wheelsets — Product requirements
+- EN 14535-1 — Brake discs for railway rolling stock
+- EN 16185-1 — Braking — Disc brake requirements
+- UIC 515 — Passenger coaches — Trailing bogies
+- UIC 541-3 — Brakes — Disc brakes and their application
+- EN 15595 — Braking — Wheel slide protection (WSP)
+
+3. BOGIE CONFIGURATION
+- Type: SF-500 two-axle trailing bogie
+- Bogie wheelbase: 2,500 mm
+- Wheel diameter: 920 mm (new), 850 mm (worn limit)
+- Axle journal bearings: sealed tapered roller, grease-lubricated, maintenance interval 1.2 million km
+- Maximum operating speed: 230 km/h
+- Bogie weight (without wheelsets): 3,200 kg
+
+4. SUSPENSION SYSTEM
+- Primary suspension: coil springs with vertical hydraulic dampers, axle-to-frame
+- Secondary suspension: air springs (2 per bogie), frame-to-car-body
+- Lateral dampers: hydraulic, 2 per bogie
+- Yaw dampers: hydraulic, 2 per bogie
+- Secondary air spring pressure range: 2.5 bar (tare) to 5.0 bar (crush load)
+- Ride quality target: Wz ≤ 2.5 (good to very good) per EN 12299 at 200 km/h on straight track
+
+5. BRAKING SYSTEM OVERVIEW
+- Service brake: pneumatic disc brake on all 4 axles
+- Emergency brake: full service brake + magnetic track brake (at speeds above 50 km/h)
+- Parking brake: spring-applied on one bogie (2 axles)
+- Wheel slide protection (WSP): per EN 15595, active on all axles during braking
+
+6. DISC BRAKE SPECIFICATIONS
+- Brake discs: 3 discs per axle (12 total per coach), ventilated cast iron per EN 14535-1
+- Disc diameter: 640 mm
+- Brake pad material: sintered metallic composite
+- Maximum disc temperature under emergency stop from 200 km/h: 450°C
+- Disc replacement interval: 1.5 million km or when thickness reaches minimum (55 mm worn limit)
+
+7. BRAKING PERFORMANCE
+- Service braking distance from 200 km/h: ≤ 1,800 m on level track (dry rail)
+- Emergency braking distance from 200 km/h: ≤ 1,400 m on level track (dry rail)
+- Braking deceleration (service, loaded): 0.9 m/s²
+- Braking deceleration (emergency, loaded): 1.15 m/s²
+- Brake application time: ≤ 2.0 seconds from driver command to 95% of target brake force
+- Performance in icy conditions: WSP system ensures minimum 75% braking effectiveness on rail adhesion coefficient of 0.05
+
+8. COLD WEATHER BRAKING PROVISIONS
+- Brake caliper seals: fluorocarbon elastomer rated to -50°C
+- Brake cylinder actuators tested and qualified at -40°C per EN 50155 OX class
+- Air dryer system prevents moisture in brake pipe, with heated drain valves
+- Parking brake: spring force designed to hold coach on 4% gradient at -40°C with frozen rail surface (adhesion 0.05)
+- Disc wiper function: automatic low-force brake application at speed to clear ice/frost from disc surfaces
+
+9. WHEEL CONDITION MONITORING
+- Wheel flat detection: accelerometer-based, per axle, alarm threshold ≥ 0.5 mm flat depth
+- Wheel temperature monitoring: infrared sensors at each bearing journal (hot axle box detection)
+- Bearing temperature alarm thresholds: warning at 80°C above ambient, alarm at 100°C above ambient
+- All monitoring data transmitted to TCMS for central logging and remote diagnostics
+
+10. NOISE AND VIBRATION
+- Rolling noise: coach contribution ≤ 92 dB(A) at 25m distance, 200 km/h, per EN ISO 3095
+- Wheel profile: optimized S1002 for reduced corrugation growth
+- Resilient wheels: rubber-bonded, reducing noise by 3-5 dB(A) compared to monobloc wheels
+- Undercar noise barriers fitted to reduce noise radiation from brake equipment

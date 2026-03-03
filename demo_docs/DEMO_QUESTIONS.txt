@@ -1,0 +1,39 @@
+DEMO QUESTIONS — Contract Requirement Language
+================================================
+
+These questions are phrased the way a customer contract would state requirements.
+The system must reason across multiple spec documents to determine compliance.
+
+--- CROSS-DOCUMENT (Graph shines here) ---
+
+1. "The vehicle shall be capable of continuous operation in extreme cold climates
+    with ambient temperatures as low as -40°C."
+    → Needs: HVAC (-40°C heating), Electrical (OX class -40°C, battery at -40°C),
+      Structural (thermal stress -40°C), Bogie (brake seals -50°C, WSP at low adhesion)
+
+2. "The vehicle shall comply with the latest European fire safety requirements
+    including material flammability, smoke density, and fire barrier integrity."
+    → Needs: Structural (EN 45545-2 HL3, material ratings), Electrical (HL3 cables,
+      EN 45545-5), Structural (fire barriers EN 45545-3, detection)
+
+3. "The operator requires that passenger safety during a collision event is ensured
+    through appropriate energy absorption and structural integrity."
+    → Needs: Structural (EN 15227, crumple zones, survival space),
+      also interior fittings (5g/3g/1g securement from EN 12663-1)
+
+4. "The vehicle shall support full evacuation of all passengers within 3 minutes
+    under emergency conditions."
+    → Needs: Structural (4 doors × 800mm, aisle width, emergency windows, 90s target),
+      Electrical (emergency lighting 90min, door emergency release),
+      PIS (PA announcement within 5s)
+
+5. "All electronic systems shall remain operational under severe electromagnetic
+    interference conditions encountered in railway tunnels and high-voltage areas."
+    → Needs: Electrical (EN 50121-3-2, radiated immunity 20V/m, lightning protection),
+      plus connector ratings and grounding
+
+--- SINGLE-DOCUMENT (Vector search can handle) ---
+
+6. "What is the maximum braking distance from 200 km/h?"
+7. "What refrigerant does the HVAC system use?"
+8. "What is the coach tare weight?"

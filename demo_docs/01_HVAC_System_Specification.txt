@@ -1,0 +1,54 @@
+HVAC SYSTEM SPECIFICATION
+Document: SPC-HVAC-2024-Rev3
+Passenger Coach Platform — Climate Control Subsystem
+
+1. SCOPE
+This specification defines the requirements for the Heating, Ventilation, and Air Conditioning (HVAC) system installed on the Viaggio Next Level passenger coach platform. The HVAC unit is roof-mounted and serves the passenger saloon, vestibule areas, and driver's cab.
+
+2. APPLICABLE STANDARDS
+- EN 14750-1:2006 — Air conditioning for urban and suburban rolling stock (Class I, Category A)
+- EN 13129:2016 — Air conditioning for main line rolling stock
+- EN 50155:2017 — Electronic equipment used on rolling stock
+- UIC 553 — Heating, ventilation, and air conditioning of coaches
+
+3. OPERATING TEMPERATURE RANGE
+The HVAC system shall maintain passenger comfort across the full external ambient temperature range:
+- Heating mode: effective from -40°C external ambient
+- Cooling mode: effective up to +45°C external ambient with solar load of 700 W/m²
+- The system transitions between heating and cooling modes automatically via the Train Control Management System (TCMS)
+
+4. INTERIOR CLIMATE TARGETS
+- Passenger saloon: 22°C ± 2°C year-round, per EN 14750-1 comfort criteria
+- Vestibule: maintained within 5°C of saloon temperature
+- Driver's cab: independently controlled, 18°C to 28°C selectable range
+- Maximum interior temperature gradient (floor to ceiling): 3°C
+- Fresh air supply: minimum 15 m³/h per passenger at full occupancy (106 seated, 180 standing)
+
+5. REFRIGERANT AND HEATING MEDIUM
+- Refrigerant: R-513A (GWP = 631), compliant with EU F-Gas Regulation 517/2014
+- Heating: electric resistance heaters (primary) + heat pump mode (secondary, effective above -15°C external)
+- Total heating capacity: 48 kW
+- Total cooling capacity: 38 kW
+
+6. AIR FILTRATION
+- HEPA H13 filtration for recirculated air per EN 1822
+- Activated carbon filters for odor and NOx removal
+- Filter replacement interval: 6 months or 60,000 km
+
+7. CONDENSATION AND MOISTURE CONTROL
+- Controlled ventilation prevents window condensation at -25°C external, 70% interior RH
+- Underfloor ducting is sloped for condensate drainage with heated drain valves to prevent ice blockage at temperatures below -20°C
+
+8. POWER CONSUMPTION
+- Maximum power draw at full heating: 52 kVA from the train auxiliary power bus (AC 400V 3-phase)
+- Maximum power draw at full cooling: 44 kVA
+- Standby power: 1.2 kVA (TCMS monitoring, valve positioning)
+
+9. NOISE REQUIREMENTS
+- Interior noise contribution from HVAC: maximum 58 dB(A) measured at seated head height
+- Compliant with EN ISO 3381 interior noise limits for high-speed rolling stock
+
+10. REDUNDANCY
+- Dual-compressor architecture: each compressor provides 60% of total cooling capacity
+- Single compressor failure allows continued operation in degraded mode
+- Heating elements are split across three independent circuits
